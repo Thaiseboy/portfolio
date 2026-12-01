@@ -16,7 +16,7 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "^7.3.16",
+    "@sanity/code-input": "^7.3.17",
     "@sanity/icons": "^5.3.0",
     "@sanity/locale-nl-nl": "^1.1.40",
     "@sanity/ui": "^4.4.12",
